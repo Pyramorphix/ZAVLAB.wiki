@@ -1,4 +1,4 @@
-# Spreadsheet Generator Documentation
+# Spreadsheet Generator
 
 `ZAVLAB.spreadsheet_generator` is a tool designed for generating convenient spreadsheets for collecting and simple processing of laboratory data.
 
