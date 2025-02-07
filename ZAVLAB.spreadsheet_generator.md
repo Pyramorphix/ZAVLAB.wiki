@@ -269,3 +269,5 @@ if __name__ == "__main__":
     # Generating output/spreadsheet.xlsx
     spreadsheet.generate(f"{path}/spreadsheet")
 ```
+This code will output the following spreadsheet:
+![image](https://github.com/user-attachments/assets/4120e1a8-a547-4393-9da5-f18c11ae9069)
