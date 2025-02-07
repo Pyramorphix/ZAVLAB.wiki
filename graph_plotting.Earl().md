@@ -1,4 +1,4 @@
-# Documentation for the `Earl` Class
+# The `Earl` Class
 The `Earl` class is a powerful tool for creating and customizing 2D and 3D plots with Matplotlib. It supports multi-subplot configurations, error bars, annotations, and lines. Users can configure plots via a JSON configuration file or override settings directly through method arguments.
 
 ---
